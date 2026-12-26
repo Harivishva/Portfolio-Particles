@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 562" width="1000" height="562" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<rect width="1000" height="562" fill="#1a1613"/>
+<circle cx="170" cy="250" r="88" fill="#0c0a09" stroke="#4ade80" stroke-width="5"/>
+<text x="170" y="262" font-size="36" font-weight="700" fill="#4ade80">SAFE</text>
+<text x="170" y="392" font-size="32" font-weight="600" fill="#edd8c2">Waiting</text>
+<text x="170" y="432" font-size="25" fill="#c5b8ac">hidden tap sensor</text>
+<circle cx="500" cy="250" r="88" fill="#0c0a09" stroke="#facc15" stroke-width="5"/>
+<text x="500" y="262" font-size="36" font-weight="700" fill="#facc15">ARMED</text>
+<text x="500" y="392" font-size="32" font-weight="600" fill="#edd8c2">10 s to cancel</text>
+<text x="500" y="432" font-size="25" fill="#c5b8ac">countdown on OLED</text>
+<circle cx="830" cy="250" r="88" fill="#0c0a09" stroke="#f87171" stroke-width="5"/>
+<text x="830" y="262" font-size="36" font-weight="700" fill="#f87171">SOS</text>
+<text x="830" y="392" font-size="32" font-weight="600" fill="#edd8c2">Location sent</text>
+<text x="830" y="432" font-size="25" fill="#c5b8ac">every 10 seconds</text>
+<path d="M272 250H382" stroke="#edd8c2" stroke-width="4" stroke-dasharray="10 8"/>
+<path d="M382 238l18 12-18 12z" fill="#edd8c2"/>
+<text x="335.0" y="226" font-size="25" fill="#edd8c2">3 taps</text>
+<path d="M602 250H712" stroke="#edd8c2" stroke-width="4" stroke-dasharray="10 8"/>
+<path d="M712 238l18 12-18 12z" fill="#edd8c2"/>
+<text x="665.0" y="226" font-size="25" fill="#edd8c2">10 s</text>
+</svg>

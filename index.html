@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hari Vishva | Software Engineering Student, AI & IoT</title>
+    <meta name="description" content="Portfolio of Hari Vishva, an Integrated M.Tech Software Engineering student at VIT Vellore building full-stack, applied AI and embedded hardware projects.">
+    <meta name="theme-color" content="#08090d">
+    <link rel="icon" type="image/png" href="Assets/mylogo-small.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..900&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- The live 3D runs on screens at least this big. Everything smaller gets a plain layout with still pictures of the same models. -->
+    <script>
+        const roomFor3D = matchMedia("(min-width: 1000px) and (min-height: 560px)");
+        document.documentElement.classList.toggle("three", roomFor3D.matches);
+    </script>
+    <script src="script.js" defer></script>
+    <script src="scene.js" defer></script>
+</head>
+
+<body>
+    <a class="skip" href="#projects">Skip to projects</a>
+    <canvas id="scene" aria-hidden="true"></canvas>
+
+    <header class="nav">
+        <a class="logo" href="#top">Hari Vishva</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <nav id="nav-links" class="nav-links" aria-label="Main">
+            <a href="#projects">Projects</a>
+            <a href="#hackathons">Hackathons</a>
+            <a href="#skills">Skills</a>
+            <a href="#about">About</a>
+            <a class="hire" href="#contact">Hire me</a>
+        </nav>
+    </header>
+    <nav class="rail" aria-label="Projects"><a href="#visionpath"><span>VisionPath-AI</span></a><a href="#silent-sos"><span>Silent SOS</span></a><a href="#dependensee"><span>DependenSee</span></a><a href="#resilimesh"><span>ResiliMesh</span></a><a href="#sign-glove"><span>Sign Language Glove</span></a><a href="#echolocate"><span>Echolocate</span></a><a href="#nexgrade"><span>NexGrade</span></a><a href="#bili-fair"><span>BiLi-Fair</span></a></nav>
+
+    <main>
+        <section class="hero" id="top" data-shape="portrait" style="--glow: #f0a05a; --spark: #fff0d8">
+            <h1>Hari <span>Vishva</span></h1>
+            <img class="still" fetchpriority="high" src="Assets/stills/portrait.webp" width="900" height="900" alt="">
+            <div class="hero-row">
+                <div class="lead">
+                    <p>Software engineering student at VIT Vellore. I build AI that sees and listens, and devices that keep working when the internet doesn't.</p>
+                    <p class="actions"><a class="btn" href="#projects">Explore my projects</a><a class="btn plain" href="#contact">Get in touch</a></p>
+                </div>
+                <ul class="wins" aria-label="Best results">
+                    <li><strong>5th place</strong><span>The Next G.D. Naidu Challenge, ₹25,000</span></li>
+                    <li><strong>Offline finalist</strong><span>Dexathon, Sathyabama Institute</span></li>
+                    <li><strong>All India Rank 116</strong><span>Nexus AI Quiz Ignite 2026</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <h2 class="unseen" id="projects">Projects</h2>
+        <section class="stop" id="visionpath" data-shape="head" data-side="1" style="--glow: #34c3dc; --spark: #eafdff">
+            <div class="hold">
+                <img class="still" src="Assets/stills/head.webp" width="900" height="900" alt="" loading="lazy">
+                <div class="sheet">
+                    <div class="head">
+                        <h3>VisionPath-AI</h3>
+                        <p class="result">Offline finalist, Dexathon</p>
+                    </div>
+                    <p>An emergency-room intake assistant. It watches and listens through an ordinary webcam and microphone, then drafts a structured summary for staff to review. Safety rules flag urgent symptoms and quote the exact evidence. It is a prototype, not a diagnostic device.</p>
+                    <ul class="facts"><li><strong>478</strong><span>face points tracked live</span></li><li><strong>2</strong><span>inputs: camera and microphone</span></li><li><strong>0</strong><span>recordings saved to disk</span></li></ul>
+                    <dl><dt>Built with</dt><dd>Python, FastAPI, Next.js, MediaPipe, Whisper</dd></dl>
+                    <div class="foot">
+                        <p class="actions"><a class="btn" href="https://github.com/Harivishva/VisionPath-AI" target="_blank" rel="noopener" aria-label="VisionPath-AI source code">Source code</a></p>
+                        <div class="photos"><a href="Assets/visionpath.webp" data-shot="VisionPath-AI intake screen with face tracking, live transcript and alerts"><img src="Assets/visionpath.webp" width="1280" height="720" alt="VisionPath-AI intake screen with face tracking, live transcript and alerts" loading="lazy"></a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="stop right" id="silent-sos" data-shape="pin" data-side="-1" style="--glow: #ff5a4e; --spark: #ffe0b8">
+            <div class="hold">
+                <img class="still" src="Assets/stills/pin.webp" width="900" height="900" alt="" loading="lazy">
+                <div class="sheet">
+                    <div class="head">
+                        <h3>Silent SOS</h3>
+                        <p class="result">5th place and ₹25,000, The Next G.D. Naidu Challenge</p>
+                    </div>
+                    <p>Tap a hidden sensor three times and it sends your live location to a paired phone, so you never have to take the phone out. I solved false alarms in software by measuring how long each tap lasts.</p>
+                    <ul class="facts"><li><strong>3</strong><span>taps raise the alarm</span></li><li><strong>10 s</strong><span>to cancel a false alarm</span></li><li><strong>10 min</strong><span>of live location updates</span></li></ul>
+                    <dl><dt>Built with</dt><dd>ESP32, C++, GPS, Bluetooth, OLED</dd></dl>
+                    <div class="foot">
+                        <p class="actions"><a class="btn" href="https://github.com/Harivishva/Silent-SOS-Device" target="_blank" rel="noopener" aria-label="Silent SOS source code">Source code</a></p>
+                        <div class="photos"><a href="Assets/silent-sos.webp" data-shot="Silent SOS prototype in its three states: safe, armed with a countdown, and SOS sent"><img src="Assets/silent-sos.webp" width="1280" height="934" alt="Silent SOS prototype in its three states: safe, armed with a countdown, and SOS sent" loading="lazy" style="object-position: 50% 52%"></a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="stop" id="dependensee" data-shape="graph" data-side="1" style="--glow: #3fdc92; --spark: #f3ffd6">
+            <div class="hold">
+                <img class="still" src="Assets/stills/graph.webp" width="900" height="900" alt="" loading="lazy">
+                <div class="sheet">
+                    <div class="head">
+                        <h3>DependenSee</h3>
+                        <p class="result">Data Structures & Algorithms course project</p>
+                    </div>
+                    <p>See what breaks before it breaks. DependenSee draws a project's packages as an interactive graph and simulates how one failure spreads. I wrote the graph algorithms from scratch. The live demo can take a minute to wake up.</p>
+                    <ul class="facts"><li><strong>16</strong><span>algorithms and structures, hand-written</span></li><li><strong>4</strong><span>ways to lay out the graph</span></li><li><strong>2</strong><span>report formats, PDF and JSON</span></li></ul>
+                    <dl><dt>Built with</dt><dd>React, TypeScript, FastAPI, SQLite, Cytoscape.js</dd></dl>
+                    <div class="foot">
+                        <p class="actions"><a class="btn" href="https://dependensee.onrender.com/" target="_blank" rel="noopener" aria-label="DependenSee live demo">Live demo</a><a class="btn plain" href="https://github.com/Harivishva/DependenSee" target="_blank" rel="noopener" aria-label="DependenSee source code">Source code</a></p>
+                        <div class="photos"><a href="Assets/dependensee.webp" data-shot="DependenSee failure simulator showing how a failed debug package affects four others"><img src="Assets/dependensee.webp" width="1280" height="650" alt="DependenSee failure simulator showing how a failed debug package affects four others" loading="lazy"></a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="stop right" id="resilimesh" data-shape="terrain" data-side="-1" style="--glow: #5cb0cf; --spark: #fff3d6">
+            <div class="hold">
+                <img class="still" src="Assets/stills/terrain.webp" width="900" height="900" alt="" loading="lazy">
+                <div class="sheet">
+                    <div class="head">
+                        <h3>ResiliMesh</h3>
+                        <p class="result">Built at INNOHACK 2.0, VIT</p>
+                    </div>
+                    <p>Flood and landslide warnings for places with no internet. Sensor nodes pass readings along by LoRa radio to a dashboard that runs on the rescue team's own ESP32.</p>
+                    <ul class="facts"><li><strong>3</strong><span>ESP32 nodes in a relay</span></li><li><strong>5</strong><span>sensors for water and land</span></li><li><strong>0</strong><span>internet connection needed</span></li></ul>
+                    <dl><dt>Built with</dt><dd>ESP32, LoRa, C++, Arduino</dd></dl>
+                    <div class="foot">
+                        <p class="actions"><a class="btn" href="https://github.com/Harivishva/ResiliMesh" target="_blank" rel="noopener" aria-label="ResiliMesh source code">Source code</a></p>
+                        <div class="photos"><a href="Assets/resilimesh-node.webp" data-shot="ResiliMesh sensor node on a breadboard, wired to its sensors"><img src="Assets/resilimesh-node.webp" width="675" height="1200" alt="ResiliMesh sensor node on a breadboard, wired to its sensors" loading="lazy" style="object-position: 50% 78%"></a><a href="Assets/resilimesh-table.webp" data-shot="ResiliMesh nodes connected to three laptops during testing"><img src="Assets/resilimesh-table.webp" width="800" height="600" alt="ResiliMesh nodes connected to three laptops during testing" loading="lazy" style="object-position: 50% 70%"></a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="stop" id="sign-glove" data-shape="hand" data-side="1" style="--glow: #ff6fa3; --spark: #ffeef2">
+            <div class="hold">
+                <img class="still" src="Assets/stills/hand.webp" width="900" height="900" alt="" loading="lazy">
+                <div class="sheet">
+                    <div class="head">
+                        <h3>Sign Language Glove</h3>
+                        <p class="result">IEEE SSCS Arduino Contest 2026</p>
+                    </div>
+                    <p>Five flex sensors and a motion sensor read each sign, a machine-learning model recognises the word, and a language model turns the words into a full sentence.</p>
+                    <ul class="facts"><li><strong>5</strong><span>flex sensors, one a finger</span></li><li><strong>6</strong><span>axes of hand movement</span></li><li><strong>2</strong><span>AI models, gesture and language</span></li></ul>
+                    <dl><dt>Built with</dt><dd>ESP32, MPU6050, machine learning, LLM</dd></dl>
+                    <div class="foot">
+                        <p class="actions"><a class="btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7527041950227636224/" target="_blank" rel="noopener" aria-label="My LinkedIn post about Sign Language Glove">LinkedIn post</a><a class="btn plain" href="#hackathons">See the event</a></p>
+                        <div class="photos"><a href="Assets/glove-hand.webp" data-shot="Sign Language Glove worn on a hand, with its sensors, controller and small display"><img src="Assets/glove-hand.webp" width="978" height="1200" alt="Sign Language Glove worn on a hand, with its sensors, controller and small display" loading="lazy" style="object-position: 50% 60%"></a><a href="Assets/glove-screen.webp" data-shot="The glove display reading: I need help pls"><img src="Assets/glove-screen.webp" width="800" height="646" alt="The glove display reading: I need help pls" loading="lazy"></a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="stop right" id="echolocate" data-shape="room" data-side="-1" style="--glow: #7b96ff; --spark: #e6edff">
+            <div class="hold">
+                <img class="still" src="Assets/stills/room.webp" width="900" height="900" alt="" loading="lazy">
+                <div class="sheet">
+                    <div class="head">
+                        <h3>Echolocate</h3>
+                        <p class="result">Built at AASHAV 2026</p>
+                    </div>
+                    <p>A wearable that helps visually impaired people move around indoors without GPS. Ultrasonic sensors find obstacles and stairs, and vibration points the way.</p>
+                    <ul class="facts"><li><strong>3</strong><span>kinds of sensor</span></li><li><strong>0</strong><span>GPS or beacons needed</span></li><li><strong>4</strong><span>people on the team</span></li></ul>
+                    <dl><dt>Built with</dt><dd>Ultrasonic sensors, MPU6050, TinyML, haptics</dd></dl>
+                    <div class="foot">
+                        <p class="actions"><a class="btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7500087077829672960/" target="_blank" rel="noopener" aria-label="My LinkedIn post about Echolocate">LinkedIn post</a><a class="btn plain" href="#hackathons">See the event</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="stop" id="nexgrade" data-shape="cap" data-side="1" style="--glow: #ae7cff; --spark: #ffd9fa">
+            <div class="hold">
+                <img class="still" src="Assets/stills/cap.webp" width="900" height="900" alt="" loading="lazy">
+                <div class="sheet">
+                    <div class="head">
+                        <h3>NexGrade</h3>
+                        <p class="result">Live web app</p>
+                    </div>
+                    <p>GPA and CGPA calculators with a target planner for VIT students. Everything is worked out on your own device, so grades are never uploaded.</p>
+                    <ul class="facts"><li><strong>3</strong><span>tools: GPA, CGPA and target</span></li><li><strong>10</strong><span>point VIT grade scale</span></li><li><strong>0</strong><span>grades uploaded</span></li></ul>
+                    <dl><dt>Built with</dt><dd>JavaScript, HTML, CSS, Three.js</dd></dl>
+                    <div class="foot">
+                        <p class="actions"><a class="btn" href="https://nexgrade.netlify.app/" target="_blank" rel="noopener" aria-label="NexGrade live demo">Live demo</a><a class="btn plain" href="https://github.com/Harivishva/NexGrade" target="_blank" rel="noopener" aria-label="NexGrade source code">Source code</a></p>
+                        <div class="photos"><a href="Assets/nexgrade.webp" data-shot="NexGrade home page with its GPA calculator"><img src="Assets/nexgrade.webp" width="1280" height="668" alt="NexGrade home page with its GPA calculator" loading="lazy"></a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="stop right" id="bili-fair" data-shape="hood" data-side="-1" style="--glow: #2fd0b8; --spark: #fff4b8">
+            <div class="hold">
+                <img class="still" src="Assets/stills/hood.webp" width="900" height="900" alt="" loading="lazy">
+                <div class="sheet">
+                    <div class="head">
+                        <h3>BiLi-Fair</h3>
+                        <p class="result">Hardware design</p>
+                    </div>
+                    <p>A low-cost, offline hood that estimates a newborn's bilirubin from skin and eye readings, corrected for skin tone.</p>
+                    <ul class="facts"><li><strong>2</strong><span>readings, skin and eye</span></li><li><strong>3D</strong><span>hood modelled in SolidWorks</span></li><li><strong>0</strong><span>internet connection needed</span></li></ul>
+                    <dl><dt>Built with</dt><dd>KiCad, SolidWorks</dd></dl>
+                    <div class="foot">
+                        <p class="actions"><a class="btn" href="https://github.com/Harivishva/BiLi-Fair" target="_blank" rel="noopener" aria-label="BiLi-Fair source code">Source code</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="stop" id="hackathons" data-shape="trophy" data-side="1" style="--glow: #ffae2b; --spark: #fff5cf">
+            <div class="hold">
+                <img class="still" src="Assets/stills/trophy.webp" width="900" height="900" alt="" loading="lazy">
+                <div class="sheet">
+                    <h2>Hackathons and competitions</h2>
+                    <ul class="events">
+                        <li>
+                            <strong class="won">5th place, ₹25,000</strong>
+                            <div><h3>The Next G.D. Naidu Challenge</h3><p>Personal safety device prototype</p></div>
+                            <p class="proof"><a href="#silent-sos">Silent SOS</a><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7483829493393149953/" target="_blank" rel="noopener" aria-label="My LinkedIn post about The Next G.D. Naidu Challenge, July 2026">My post, Jul 2026</a></p>
+                        </li>
+                        <li>
+                            <strong class="won">Offline finalist</strong>
+                            <div><h3>Dexathon</h3><p>Sathyabama Institute, Chennai. Team of four</p></div>
+                            <p class="proof"><a href="#visionpath">VisionPath-AI</a><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7525600547966619648/" target="_blank" rel="noopener" aria-label="My LinkedIn post about Dexathon, November 2026">My post, Nov 2026</a></p>
+                        </li>
+                        <li>
+                            <strong class="won">All India Rank 116</strong>
+                            <div><h3>Nexus AI Quiz Ignite 2026</h3><p>Nexus with Unstop. Scored 15 out of 15</p></div>
+                            <p class="proof"><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7488153378246651904/" target="_blank" rel="noopener" aria-label="My LinkedIn post about the Nexus AI Quiz, July 2026">My post, Jul 2026</a></p>
+                        </li>
+                        <li>
+                            <strong class="won">Working prototype</strong>
+                            <div><h3>INNOHACK 2.0</h3><p>VIT Vellore. Team Fluxion</p></div>
+                            <p class="proof"><a href="#resilimesh">ResiliMesh</a><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7496810936201052160/" target="_blank" rel="noopener" aria-label="My LinkedIn post about INNOHACK 2.0, August 2026">My post, Aug 2026</a></p>
+                        </li>
+                        <li>
+                            <strong class="won">Working prototype</strong>
+                            <div><h3>AASHAV 2026, The Hope</h3><p>National hackathon by SIMATS Engineering. Team Fluxion</p></div>
+                            <p class="proof"><a href="#echolocate">Echolocate</a><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7500087077829672960/" target="_blank" rel="noopener" aria-label="My LinkedIn post about AASHAV 2026, August 2026">My post, Aug 2026</a></p>
+                        </li>
+                        <li>
+                            <strong class="won">Contest entry</strong>
+                            <div><h3>IEEE SSCS Arduino Contest 2026</h3><p>IEEE Solid-State Circuits Society. Team entry</p></div>
+                            <p class="proof"><a href="#sign-glove">Sign Language Glove</a><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7527041950227636224/" target="_blank" rel="noopener" aria-label="My LinkedIn post about the Sign Language Glove, November 2026">My post, Nov 2026</a></p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="stop right" id="skills" data-shape="chip" data-side="-1" style="--glow: #f0803a; --spark: #fff0d8">
+            <div class="hold">
+                <img class="still" src="Assets/stills/chip.webp" width="900" height="900" alt="" loading="lazy">
+                <div class="sheet">
+                    <h2>Skills</h2>
+                    <div class="skills">
+                        <div>
+                            <h3>Software</h3>
+                            <ul>
+                                <li><b>Python</b><a href="#visionpath">VisionPath-AI</a></li>
+                                <li><b>TypeScript</b><a href="#dependensee">DependenSee</a></li>
+                                <li><b>JavaScript</b><a href="#nexgrade">NexGrade</a></li>
+                                <li><b>C++</b><a href="#silent-sos">Silent SOS</a></li>
+                                <li><b>Java</b></li>
+                                <li><b>React</b><a href="#dependensee">DependenSee</a></li>
+                                <li><b>Next.js</b><a href="#visionpath">VisionPath-AI</a></li>
+                                <li><b>FastAPI</b><a href="#visionpath">VisionPath-AI</a></li>
+                                <li><b>SQLite</b><a href="#dependensee">DependenSee</a></li>
+                                <li><b>Git and GitHub</b><a href="https://github.com/Harivishva/" target="_blank" rel="noopener">My GitHub</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3>AI and hardware</h3>
+                            <ul>
+                                <li><b>OpenCV</b><a href="#visionpath">VisionPath-AI</a></li>
+                                <li><b>MediaPipe</b><a href="#visionpath">VisionPath-AI</a></li>
+                                <li><b>Whisper</b><a href="#visionpath">VisionPath-AI</a></li>
+                                <li><b>TinyML</b><a href="#echolocate">Echolocate</a></li>
+                                <li><b>ESP32</b><a href="#silent-sos">Silent SOS</a></li>
+                                <li><b>Arduino</b><a href="#resilimesh">ResiliMesh</a></li>
+                                <li><b>LoRa radio</b><a href="#resilimesh">ResiliMesh</a></li>
+                                <li><b>GPS and Bluetooth</b><a href="#silent-sos">Silent SOS</a></li>
+                                <li><b>MPU6050 sensor</b><a href="#echolocate">Echolocate</a></li>
+                                <li><b>KiCad</b><a href="#bili-fair">BiLi-Fair</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <h3>Certificates</h3>
+                    <ul class="certs">
+                        <li><a href="https://www.coursera.org/account/accomplishments/specialization/EZNJIW1ZQQFQ" target="_blank" rel="noopener"><strong>Google AI</strong><span>Google on Coursera, May 2026</span></a></li>
+                        <li><a href="https://www.guvi.in/share-certificate/490L7Q1l978m58WN7M" target="_blank" rel="noopener"><strong>JavaScript</strong><span>HCL GUVI, May 2026</span></a></li>
+                        <li><a href="https://www.guvi.in/share-certificate/j1554722ewSs9G7f35" target="_blank" rel="noopener"><strong>HTML & CSS</strong><span>HCL GUVI, July 2025</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="stop" id="about" data-shape="portrait" data-side="1" style="--glow: #f0a05a; --spark: #fff0d8">
+            <div class="hold">
+                <img class="still" src="Assets/stills/portrait.webp" width="900" height="900" alt="" loading="lazy">
+                <div class="sheet">
+                    <h2>About me</h2>
+                    <p>I like problems where software has to deal with the real world: a patient describing symptoms, a river rising where there is no signal, or one broken package taking down a whole project.</p>
+                    <p>I learn by building, usually with a team and a deadline. That has taken me from web apps to computer vision, speech processing and sensor networks. Next, I want to keep building useful things alongside experienced engineers.</p>
+                    <ul class="roles">
+                        <li><h3>Junior Core, The Electronics Club</h3><p>VIT Vellore, January 2026 to present</p></li>
+                        <li><h3>Integrated M.Tech, Software Engineering</h3><p>VIT Vellore, second year, 2025 to present</p></li>
+                        <li><h3>Looking for</h3><p>Internships in software, AI or embedded systems</p></li>
+                        <li><h3>Based in</h3><p>Tiruvannamalai, Tamil Nadu, India</p></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="stop contact" id="contact" data-shape="sea" style="--glow: #e08a4a; --spark: #ffeeda">
+            <div class="hold">
+                <img class="still" src="Assets/stills/sea.webp" width="900" height="900" alt="" loading="lazy">
+                <div class="reach">
+                    <h2>Let's build something</h2>
+                    <p>Have an internship, a hackathon team or an idea? Send me a message, or email me directly.</p>
+                    <p><a class="email" href="mailto:harivishva008@gmail.com">harivishva008@gmail.com</a></p>
+                    <p class="social"><a href="https://www.linkedin.com/in/hari-vishva-s/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Harivishva/" target="_blank" rel="noopener">GitHub</a><a href="https://www.instagram.com/hurrywishvaa.8/" target="_blank" rel="noopener">Instagram</a></p>
+                    <p class="place">Tiruvannamalai, Tamil Nadu, India</p>
+                </div>
+                <div class="sheet">
+                    <form id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                        <input type="hidden" name="form-name" value="contact">
+                        <input type="hidden" name="subject" value="New portfolio message (%{submissionId})">
+                        <p hidden><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+                        <div class="field">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+                        <div class="field wide">
+                            <label for="type">What is it about?</label>
+                            <select name="type" id="type">
+                                <option selected>Internship Opportunity</option>
+                                <option>Project Collaboration</option>
+                                <option>Hackathon/Competition</option>
+                                <option>Web Development Project</option>
+                                <option>College/Academic Discussion</option>
+                                <option>Technical Support</option>
+                                <option>General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="field wide">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button class="btn" type="submit">Send message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Hari Vishva</p>
+        <a href="#top">Back to top</a>
+    </footer>
+
+    <div id="successAlert" class="toast" role="status">
+        <span>Message sent. Thanks for reaching out, I'll get back to you soon.</span>
+        <button type="button" aria-label="Close" onclick="closeAlert(this)">✕</button>
+    </div>
+    <div id="failureAlert" class="toast failed" role="alert">
+        <span>Your message wasn't sent. Please try again, or email me instead.</span>
+        <button type="button" aria-label="Close" onclick="closeAlert(this)">✕</button>
+    </div>
+    <dialog id="shot" aria-label="Project picture">
+        <img src="data:," alt="">
+        <p><span></span><button class="btn" type="button">Close</button></p>
+    </dialog>
+</body>
+
+</html>

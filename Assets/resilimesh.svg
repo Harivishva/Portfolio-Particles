@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 562" width="1000" height="562" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<rect width="1000" height="562" fill="#1a1613"/>
+<circle cx="170" cy="250" r="88" fill="#0c0a09" stroke="#c5a078" stroke-width="5"/>
+<text x="170" y="262" font-size="36" font-weight="700" fill="#c5a078">Node A</text>
+<text x="170" y="392" font-size="32" font-weight="600" fill="#edd8c2">River</text>
+<text x="170" y="432" font-size="25" fill="#c5b8ac">water level, pressure</text>
+<circle cx="500" cy="250" r="88" fill="#0c0a09" stroke="#c5a078" stroke-width="5"/>
+<text x="500" y="262" font-size="36" font-weight="700" fill="#c5a078">Node B</text>
+<text x="500" y="392" font-size="32" font-weight="600" fill="#edd8c2">Hillside</text>
+<text x="500" y="432" font-size="25" fill="#c5b8ac">rain, soil, vibration</text>
+<circle cx="830" cy="250" r="88" fill="#0c0a09" stroke="#c5a078" stroke-width="5"/>
+<text x="830" y="262" font-size="36" font-weight="700" fill="#c5a078">Node C</text>
+<text x="830" y="392" font-size="32" font-weight="600" fill="#edd8c2">Rescue team</text>
+<text x="830" y="432" font-size="25" fill="#c5b8ac">offline dashboard</text>
+<path d="M272 250H382" stroke="#edd8c2" stroke-width="4" stroke-dasharray="10 8"/>
+<path d="M382 238l18 12-18 12z" fill="#edd8c2"/>
+<text x="335.0" y="226" font-size="25" fill="#edd8c2">LoRa</text>
+<path d="M602 250H712" stroke="#edd8c2" stroke-width="4" stroke-dasharray="10 8"/>
+<path d="M712 238l18 12-18 12z" fill="#edd8c2"/>
+<text x="665.0" y="226" font-size="25" fill="#edd8c2">LoRa</text>
+</svg>
